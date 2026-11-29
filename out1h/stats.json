@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 02:52:07",
-  "generated_at_utc": "2026-11-28T18:52:07Z",
+  "generated_at": "2026-11-29 08:30:17",
+  "generated_at_utc": "2026-11-29T00:30:17Z",
   "sources": [
     {
       "name": "anaer",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Peasoft",
-      "count": 318,
+      "count": 306,
       "status": "ok"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 15,
+      "count": 12,
       "status": "ok"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 760,
+      "count": 761,
       "status": "ok"
     },
     {
@@ -68,46 +68,46 @@
       "status": "ok"
     }
   ],
-  "raw": 7955,
-  "valid": 7955,
-  "uniq": 5962,
+  "raw": 7941,
+  "valid": 7941,
+  "uniq": 5976,
   "screened": true,
-  "tcp_alive": 2609,
+  "tcp_alive": 2619,
   "kept": 500,
   "by_region": {
     "IT": 11,
-    "??": 177,
-    "NL": 9,
+    "??": 175,
+    "NL": 8,
     "RU": 3,
-    "US": 177,
-    "GB": 54,
+    "US": 173,
     "AU": 3,
-    "KR": 3,
+    "GB": 53,
+    "KR": 4,
     "CA": 11,
+    "DE": 4,
     "FR": 7,
-    "DE": 3,
-    "UA": 1,
-    "ES": 13,
     "NO": 1,
-    "SE": 1,
-    "JP": 6,
+    "JP": 7,
     "AT": 1,
     "CH": 4,
-    "HK": 2,
+    "SE": 1,
+    "UA": 1,
+    "ES": 13,
+    "HK": 1,
     "SG": 7,
     "ZA": 2,
-    "BR": 3,
+    "BR": 9,
     "TH": 1
   },
   "by_proto": {
-    "ss": 219,
-    "vless": 29,
+    "ss": 223,
+    "vless": 31,
     "hysteria2": 13,
-    "vmess": 227,
+    "vmess": 221,
     "trojan": 12
   },
-  "tcp_ms_median": 47,
-  "elapsed_s": 34.3,
+  "tcp_ms_median": 49,
+  "elapsed_s": 35.5,
   "files": [
     "sub.txt",
     "links.txt",
