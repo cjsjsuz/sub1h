@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 00:28:34",
-  "generated_at_utc": "2026-12-17T16:28:34Z",
+  "generated_at": "2026-12-18 05:08:21",
+  "generated_at_utc": "2026-12-17T21:08:21Z",
   "sources": [
     {
       "name": "anaer",
@@ -9,7 +9,7 @@
     },
     {
       "name": "mahdibland",
-      "count": 4497,
+      "count": 4514,
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "name": "mfuu",
-      "count": 79,
+      "count": 262,
       "status": "ok"
     },
     {
@@ -68,51 +68,51 @@
       "status": "ok"
     }
   ],
-  "raw": 8835,
-  "valid": 8835,
-  "uniq": 6558,
+  "raw": 9035,
+  "valid": 9035,
+  "uniq": 6560,
   "screened": true,
-  "tcp_alive": 3010,
+  "tcp_alive": 3028,
   "kept": 500,
   "by_region": {
     "IT": 14,
-    "??": 158,
-    "NL": 9,
-    "US": 192,
+    "??": 154,
+    "NL": 10,
+    "US": 190,
     "RU": 1,
+    "ES": 3,
     "GB": 54,
     "AU": 4,
-    "ES": 7,
-    "HK": 3,
     "CA": 6,
     "BR": 3,
-    "DE": 8,
-    "FR": 8,
-    "CZ": 1,
-    "CH": 8,
-    "UA": 2,
+    "HK": 4,
+    "DE": 11,
+    "FR": 7,
+    "UA": 6,
+    "CH": 9,
     "SE": 2,
-    "AR": 2,
-    "SG": 7,
+    "CZ": 1,
+    "FI": 2,
+    "SG": 6,
     "MY": 1,
-    "VN": 1,
-    "ZA": 2,
-    "IE": 1,
-    "TW": 1,
-    "AT": 1,
+    "TW": 2,
     "JP": 2,
-    "FI": 1,
-    "TH": 1
+    "AT": 1,
+    "TH": 1,
+    "IE": 1,
+    "VN": 1,
+    "AR": 2,
+    "ZA": 2
   },
   "by_proto": {
-    "ss": 238,
-    "vless": 18,
-    "vmess": 210,
+    "ss": 254,
+    "vless": 17,
+    "vmess": 194,
     "hysteria2": 19,
-    "trojan": 15
+    "trojan": 16
   },
-  "tcp_ms_median": 49,
-  "elapsed_s": 36.5,
+  "tcp_ms_median": 74,
+  "elapsed_s": 34.2,
   "files": [
     "sub.txt",
     "links.txt",
