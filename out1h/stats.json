@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17 05:40:10",
-  "generated_at_utc": "2026-12-16T21:40:10Z",
+  "generated_at": "2026-12-17 10:16:42",
+  "generated_at_utc": "2026-12-17T02:16:42Z",
   "sources": [
     {
       "name": "anaer",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 11,
+      "count": 12,
       "status": "ok"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 752,
+      "count": 750,
       "status": "ok"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "awesome-vpn",
-      "count": 11,
+      "count": 18,
       "status": "ok"
     },
     {
@@ -68,45 +68,45 @@
       "status": "ok"
     }
   ],
-  "raw": 7704,
-  "valid": 7703,
-  "uniq": 6137,
+  "raw": 7710,
+  "valid": 7709,
+  "uniq": 6123,
   "screened": true,
-  "tcp_alive": 2205,
+  "tcp_alive": 2387,
   "kept": 500,
   "by_region": {
     "IT": 11,
-    "??": 243,
-    "NL": 7,
+    "??": 251,
+    "NL": 8,
+    "AU": 1,
+    "DE": 7,
     "RU": 1,
-    "GB": 50,
+    "GB": 53,
     "CA": 4,
     "FR": 9,
-    "DE": 5,
-    "US": 130,
-    "UA": 1,
-    "CH": 3,
+    "US": 112,
     "AT": 1,
     "ES": 10,
-    "FI": 1,
+    "CH": 3,
     "SE": 1,
+    "UA": 1,
+    "FI": 1,
     "SG": 6,
     "ZA": 2,
     "HK": 3,
     "TW": 1,
     "JP": 4,
-    "AU": 1,
-    "BR": 6
+    "BR": 10
   },
   "by_proto": {
-    "ss": 191,
-    "vless": 15,
-    "vmess": 263,
-    "hysteria2": 19,
-    "trojan": 12
+    "ss": 180,
+    "vless": 16,
+    "vmess": 264,
+    "trojan": 20,
+    "hysteria2": 20
   },
-  "tcp_ms_median": 32,
-  "elapsed_s": 36.5,
+  "tcp_ms_median": 15,
+  "elapsed_s": 33.9,
   "files": [
     "sub.txt",
     "links.txt",
