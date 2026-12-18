@@ -1,15 +1,15 @@
 # 本轮订阅生成报告
 
-生成时间：2026-12-18 05:08:21（北京时间）
+生成时间：2026-12-18 09:26:20（北京时间）
 
 ## 漏斗
 
 | 阶段 | 数量 |
 |---|---|
-| 原始解析 | 9035 |
-| 合法 | 9035 |
-| 去重 | 6560 |
-| TCP 存活 | 3028 |
+| 原始解析 | 9037 |
+| 合法 | 9037 |
+| 去重 | 6562 |
+| TCP 存活 | 3043 |
 | 最终保留 | 500 |
 
 ## 源状态
@@ -18,7 +18,7 @@
 - mahdibland: 4514 条（ok）
 - Peasoft: 367 条（ok）
 - Eternity: 200 条（ok）
-- Pawdroid: 16 条（ok）
+- Pawdroid: 18 条（ok）
 - roosterkid: 0 条（ok）
 - mheidari-ss: 1088 条（ok）
 - mfuu: 262 条（ok）
@@ -30,7 +30,7 @@
 
 ## 地区分布
 
-US:190 ??:154 GB:54 IT:14 DE:11 NL:10 CH:9 FR:7 CA:6 UA:6 SG:6 AU:4 HK:4 ES:3 BR:3 SE:2 FI:2 TW:2 JP:2 AR:2 ZA:2 RU:1 CZ:1 MY:1 AT:1 TH:1 IE:1 VN:1
+US:187 ??:159 GB:54 IT:14 NL:10 DE:10 CH:9 FR:7 CA:6 SG:6 AU:4 HK:4 UA:4 ES:3 BR:3 SE:2 FI:2 TW:2 JP:2 AR:2 ZA:2 RU:1 CZ:1 MY:1 TH:1 AT:1 IE:1 KR:1 VN:1
 
 ## 协议分布
 
