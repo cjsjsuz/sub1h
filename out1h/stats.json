@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 03:45:27",
-  "generated_at_utc": "2026-12-19T19:45:27Z",
+  "generated_at": "2026-12-20 06:57:30",
+  "generated_at_utc": "2026-12-19T22:57:30Z",
   "sources": [
     {
       "name": "anaer",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Peasoft",
-      "count": 360,
+      "count": 352,
       "status": "ok"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1472,
+      "count": 1410,
       "status": "ok"
     },
     {
@@ -68,33 +68,33 @@
       "status": "ok"
     }
   ],
-  "raw": 8696,
-  "valid": 8695,
-  "uniq": 6828,
+  "raw": 8626,
+  "valid": 8625,
+  "uniq": 6775,
   "screened": true,
-  "tcp_alive": 3125,
+  "tcp_alive": 3070,
   "kept": 500,
   "by_region": {
     "IT": 18,
-    "??": 186,
-    "NL": 10,
+    "??": 187,
+    "NL": 11,
     "RU": 1,
     "AU": 2,
-    "ES": 5,
-    "US": 134,
-    "CA": 18,
-    "GB": 45,
+    "CA": 19,
+    "US": 128,
+    "GB": 48,
     "DE": 18,
+    "ES": 5,
     "SG": 5,
-    "UA": 10,
+    "UA": 8,
     "FR": 12,
-    "CH": 13,
-    "CZ": 1,
-    "FI": 2,
-    "SE": 2,
     "PL": 1,
-    "BR": 5,
-    "HK": 2,
+    "CH": 10,
+    "FI": 2,
+    "CZ": 1,
+    "SE": 2,
+    "BR": 9,
+    "HK": 3,
     "MY": 1,
     "IE": 1,
     "AT": 1,
@@ -105,14 +105,14 @@
     "VN": 1
   },
   "by_proto": {
-    "ss": 270,
-    "vless": 13,
+    "ss": 275,
+    "vless": 12,
     "hysteria2": 21,
-    "vmess": 183,
+    "vmess": 179,
     "trojan": 13
   },
-  "tcp_ms_median": 40,
-  "elapsed_s": 35.6,
+  "tcp_ms_median": 37,
+  "elapsed_s": 42.9,
   "files": [
     "sub.txt",
     "links.txt",
