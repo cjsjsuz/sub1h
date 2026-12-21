@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21 07:24:27",
-  "generated_at_utc": "2026-12-20T23:24:27Z",
+  "generated_at": "2026-12-21 13:20:20",
+  "generated_at_utc": "2026-12-21T05:20:20Z",
   "sources": [
     {
       "name": "anaer",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Peasoft",
-      "count": 389,
+      "count": 441,
       "status": "ok"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1615,
+      "count": 1516,
       "status": "ok"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "awesome-vpn",
-      "count": 16,
+      "count": 41,
       "status": "ok"
     },
     {
@@ -68,51 +68,51 @@
       "status": "ok"
     }
   ],
-  "raw": 8784,
-  "valid": 8783,
-  "uniq": 6993,
+  "raw": 8762,
+  "valid": 8761,
+  "uniq": 6913,
   "screened": true,
-  "tcp_alive": 3298,
+  "tcp_alive": 3198,
   "kept": 500,
   "by_region": {
     "IT": 22,
-    "??": 179,
-    "NL": 10,
+    "??": 195,
+    "NL": 8,
     "RU": 1,
+    "US": 118,
     "AU": 2,
-    "US": 143,
-    "GB": 56,
-    "SG": 4,
-    "CA": 11,
-    "HK": 2,
-    "ES": 7,
-    "DE": 17,
-    "FR": 12,
+    "SG": 6,
+    "CA": 15,
+    "GB": 57,
     "UA": 4,
+    "FR": 12,
+    "DE": 19,
+    "CH": 13,
     "CZ": 1,
-    "CH": 9,
+    "ES": 8,
     "PL": 1,
-    "FI": 2,
     "SE": 2,
-    "BR": 4,
-    "TW": 2,
-    "JP": 2,
+    "FI": 2,
+    "BR": 1,
+    "HK": 3,
     "IE": 1,
     "AT": 1,
-    "MY": 1,
-    "VN": 1,
+    "TW": 2,
     "AR": 1,
-    "ZA": 2
+    "JP": 1,
+    "ZA": 2,
+    "MY": 1,
+    "VN": 1
   },
   "by_proto": {
-    "ss": 287,
-    "vless": 13,
+    "ss": 283,
+    "vless": 12,
     "hysteria2": 21,
-    "vmess": 162,
-    "trojan": 17
+    "vmess": 168,
+    "trojan": 16
   },
-  "tcp_ms_median": 80,
-  "elapsed_s": 33.2,
+  "tcp_ms_median": 76,
+  "elapsed_s": 35.7,
   "files": [
     "sub.txt",
     "links.txt",
