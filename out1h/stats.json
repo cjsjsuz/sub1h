@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21 13:20:20",
-  "generated_at_utc": "2026-12-21T05:20:20Z",
+  "generated_at": "2026-12-21 22:56:59",
+  "generated_at_utc": "2026-12-21T14:56:59Z",
   "sources": [
     {
       "name": "anaer",
-      "count": 1795,
+      "count": 2564,
       "status": "ok"
     },
     {
       "name": "mahdibland",
-      "count": 4456,
+      "count": 4519,
       "status": "ok"
     },
     {
       "name": "Peasoft",
-      "count": 441,
+      "count": 407,
       "status": "ok"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 20,
+      "count": 3,
       "status": "ok"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1516,
+      "count": 1610,
       "status": "ok"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "name": "Barabama",
-      "count": 16,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -68,51 +68,45 @@
       "status": "ok"
     }
   ],
-  "raw": 8762,
-  "valid": 8761,
-  "uniq": 6913,
+  "raw": 9643,
+  "valid": 9643,
+  "uniq": 7275,
   "screened": true,
-  "tcp_alive": 3198,
+  "tcp_alive": 3851,
   "kept": 500,
   "by_region": {
     "IT": 22,
-    "??": 195,
-    "NL": 8,
+    "??": 148,
+    "NL": 9,
     "RU": 1,
-    "US": 118,
-    "AU": 2,
-    "SG": 6,
+    "US": 166,
+    "TH": 1,
+    "ES": 7,
+    "AU": 3,
+    "SG": 3,
     "CA": 15,
-    "GB": 57,
-    "UA": 4,
-    "FR": 12,
-    "DE": 19,
-    "CH": 13,
+    "GB": 70,
+    "FR": 13,
+    "DE": 25,
+    "UA": 3,
+    "CH": 5,
     "CZ": 1,
-    "ES": 8,
     "PL": 1,
-    "SE": 2,
-    "FI": 2,
-    "BR": 1,
-    "HK": 3,
-    "IE": 1,
-    "AT": 1,
-    "TW": 2,
-    "AR": 1,
-    "JP": 1,
-    "ZA": 2,
-    "MY": 1,
-    "VN": 1
+    "FI": 1,
+    "SE": 1,
+    "BR": 3,
+    "HK": 1,
+    "IE": 1
   },
   "by_proto": {
-    "ss": 283,
-    "vless": 12,
+    "ss": 269,
+    "vless": 13,
     "hysteria2": 21,
-    "vmess": 168,
+    "vmess": 181,
     "trojan": 16
   },
-  "tcp_ms_median": 76,
-  "elapsed_s": 35.7,
+  "tcp_ms_median": 66,
+  "elapsed_s": 37.5,
   "files": [
     "sub.txt",
     "links.txt",
