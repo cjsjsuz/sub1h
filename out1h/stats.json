@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22 11:51:07",
-  "generated_at_utc": "2026-12-22T03:51:07Z",
+  "generated_at": "2026-12-22 19:23:56",
+  "generated_at_utc": "2026-12-22T11:23:56Z",
   "sources": [
     {
       "name": "anaer",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 5,
+      "count": 6,
       "status": "ok"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1706,
+      "count": 1720,
       "status": "ok"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "name": "Barabama",
-      "count": 22,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -68,29 +68,29 @@
       "status": "ok"
     }
   ],
-  "raw": 10266,
-  "valid": 10266,
-  "uniq": 7905,
+  "raw": 10283,
+  "valid": 10283,
+  "uniq": 7924,
   "screened": true,
-  "tcp_alive": 4000,
+  "tcp_alive": 4003,
   "kept": 500,
   "by_region": {
     "IT": 23,
-    "??": 138,
-    "NL": 9,
+    "??": 141,
+    "NL": 8,
     "RU": 1,
-    "US": 158,
+    "US": 161,
     "AU": 3,
     "CA": 23,
     "ES": 11,
     "SG": 2,
-    "GB": 73,
     "FR": 13,
+    "GB": 70,
+    "DE": 16,
     "UA": 6,
-    "DE": 17,
-    "CH": 11,
     "CZ": 1,
-    "FI": 2,
+    "CH": 11,
+    "FI": 1,
     "SE": 2,
     "PL": 1,
     "BR": 3,
@@ -99,14 +99,14 @@
     "AT": 1
   },
   "by_proto": {
-    "ss": 293,
-    "vless": 14,
+    "ss": 290,
+    "vless": 15,
     "hysteria2": 20,
-    "vmess": 158,
-    "trojan": 15
+    "vmess": 159,
+    "trojan": 16
   },
-  "tcp_ms_median": 74,
-  "elapsed_s": 38.2,
+  "tcp_ms_median": 60,
+  "elapsed_s": 38.1,
   "files": [
     "sub.txt",
     "links.txt",
