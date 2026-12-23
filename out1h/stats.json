@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 03:12:04",
-  "generated_at_utc": "2026-12-22T19:12:04Z",
+  "generated_at": "2026-12-23 08:23:06",
+  "generated_at_utc": "2026-12-23T00:23:06Z",
   "sources": [
     {
       "name": "anaer",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Peasoft",
-      "count": 397,
+      "count": 388,
       "status": "ok"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 12,
+      "count": 4,
       "status": "ok"
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1745,
+      "count": 1770,
       "status": "ok"
     },
     {
       "name": "mfuu",
-      "count": 179,
+      "count": 43,
       "status": "ok"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "awesome-vpn",
-      "count": 19,
+      "count": 41,
       "status": "ok"
     },
     {
@@ -68,43 +68,47 @@
       "status": "ok"
     }
   ],
-  "raw": 9806,
-  "valid": 9806,
-  "uniq": 7397,
+  "raw": 9700,
+  "valid": 9700,
+  "uniq": 7381,
   "screened": true,
-  "tcp_alive": 3954,
+  "tcp_alive": 3889,
   "kept": 500,
   "by_region": {
-    "IT": 20,
-    "??": 158,
-    "NL": 10,
-    "US": 160,
+    "IT": 15,
+    "??": 156,
+    "NL": 8,
     "RU": 1,
-    "FR": 14,
-    "PL": 1,
-    "UA": 6,
-    "BR": 3,
-    "TR": 1,
-    "NO": 1,
+    "US": 147,
     "TH": 1,
-    "DE": 33,
-    "SG": 2,
-    "AU": 3,
-    "CA": 29,
-    "GB": 41,
+    "FR": 14,
+    "IN": 2,
+    "PL": 2,
+    "HK": 3,
+    "BR": 3,
+    "UA": 7,
+    "AU": 4,
+    "CA": 27,
+    "DE": 25,
+    "GB": 56,
     "CZ": 1,
     "ES": 7,
-    "CH": 8
+    "SG": 6,
+    "SE": 3,
+    "TW": 2,
+    "JP": 2,
+    "CH": 7,
+    "FI": 1
   },
   "by_proto": {
-    "ss": 249,
-    "vless": 13,
-    "vmess": 195,
+    "ss": 275,
+    "vless": 14,
+    "vmess": 177,
     "hysteria2": 20,
-    "trojan": 23
+    "trojan": 14
   },
-  "tcp_ms_median": 58,
-  "elapsed_s": 42.2,
+  "tcp_ms_median": 83,
+  "elapsed_s": 35.5,
   "files": [
     "sub.txt",
     "links.txt",
