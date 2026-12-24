@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 09:22:27",
-  "generated_at_utc": "2026-12-24T01:22:27Z",
+  "generated_at": "2026-12-24 16:43:25",
+  "generated_at_utc": "2026-12-24T08:43:25Z",
   "sources": [
     {
       "name": "anaer",
@@ -9,12 +9,12 @@
     },
     {
       "name": "mahdibland",
-      "count": 4507,
+      "count": 4534,
       "status": "ok"
     },
     {
       "name": "Peasoft",
-      "count": 323,
+      "count": 307,
       "status": "ok"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 4,
+      "count": 10,
       "status": "ok"
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1792,
+      "count": 1867,
       "status": "ok"
     },
     {
       "name": "mfuu",
-      "count": 79,
+      "count": 75,
       "status": "ok"
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "name": "Ruk1ng001",
-      "count": 31,
+      "count": 24,
       "status": "ok"
     },
     {
       "name": "awesome-vpn",
-      "count": 17,
+      "count": 44,
       "status": "ok"
     },
     {
@@ -68,49 +68,47 @@
       "status": "ok"
     }
   ],
-  "raw": 9453,
-  "valid": 9453,
-  "uniq": 7263,
+  "raw": 9561,
+  "valid": 9561,
+  "uniq": 7356,
   "screened": true,
-  "tcp_alive": 3874,
+  "tcp_alive": 3948,
   "kept": 500,
   "by_region": {
-    "IT": 19,
-    "??": 144,
-    "NL": 10,
-    "ZA": 1,
-    "ES": 8,
-    "PL": 2,
-    "HK": 4,
-    "SE": 1,
-    "AU": 3,
-    "IN": 1,
-    "GB": 67,
-    "FR": 13,
-    "NO": 1,
+    "IT": 21,
+    "??": 150,
+    "NL": 11,
     "TR": 1,
-    "RU": 1,
-    "US": 144,
-    "TH": 1,
+    "ZA": 1,
+    "SE": 1,
+    "RU": 2,
+    "HK": 4,
+    "GB": 68,
+    "ES": 8,
+    "UA": 7,
+    "PL": 2,
+    "IN": 1,
+    "US": 136,
+    "AU": 2,
     "CA": 26,
-    "UA": 6,
+    "FR": 12,
     "DE": 30,
-    "CH": 9,
     "CZ": 1,
+    "CH": 10,
     "SG": 2,
-    "BR": 3,
-    "AT": 1,
-    "FI": 1
+    "BR": 2,
+    "FI": 1,
+    "AT": 1
   },
   "by_proto": {
-    "ss": 278,
+    "ss": 281,
     "vless": 15,
-    "trojan": 38,
-    "vmess": 149,
+    "trojan": 34,
+    "vmess": 150,
     "hysteria2": 20
   },
-  "tcp_ms_median": 77,
-  "elapsed_s": 33.6,
+  "tcp_ms_median": 67,
+  "elapsed_s": 35.9,
   "files": [
     "sub.txt",
     "links.txt",
