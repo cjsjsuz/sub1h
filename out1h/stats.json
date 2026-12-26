@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26 10:54:57",
-  "generated_at_utc": "2026-12-26T02:54:57Z",
+  "generated_at": "2026-12-26 17:44:56",
+  "generated_at_utc": "2026-12-26T09:44:56Z",
   "sources": [
     {
       "name": "anaer",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 8,
+      "count": 20,
       "status": "ok"
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 1937,
+      "count": 1925,
       "status": "ok"
     },
     {
       "name": "mfuu",
-      "count": 81,
+      "count": 97,
       "status": "ok"
     },
     {
@@ -68,45 +68,44 @@
       "status": "ok"
     }
   ],
-  "raw": 9770,
-  "valid": 9770,
-  "uniq": 7489,
+  "raw": 9786,
+  "valid": 9786,
+  "uniq": 7491,
   "screened": true,
   "tcp_alive": 3913,
   "kept": 500,
   "by_region": {
-    "IT": 22,
-    "??": 153,
+    "IT": 21,
+    "??": 151,
     "NL": 9,
-    "ZA": 1,
-    "AU": 4,
-    "SE": 2,
-    "NO": 1,
-    "PL": 1,
-    "RU": 2,
-    "UA": 9,
-    "ES": 10,
-    "FR": 13,
     "HK": 3,
-    "US": 129,
-    "GB": 67,
-    "DE": 29,
-    "BR": 3,
-    "CA": 28,
+    "AU": 4,
+    "ES": 9,
+    "SE": 1,
+    "FR": 13,
+    "NO": 1,
+    "UA": 9,
+    "RU": 2,
+    "ZA": 1,
+    "PL": 1,
+    "US": 130,
+    "DE": 34,
+    "BR": 7,
+    "CA": 27,
+    "GB": 66,
     "CZ": 1,
-    "CH": 11,
-    "SG": 1,
+    "CH": 9,
     "AT": 1
   },
   "by_proto": {
-    "ss": 291,
+    "ss": 285,
     "vless": 12,
     "trojan": 30,
-    "vmess": 147,
+    "vmess": 153,
     "hysteria2": 20
   },
-  "tcp_ms_median": 123,
-  "elapsed_s": 35.4,
+  "tcp_ms_median": 124,
+  "elapsed_s": 37.1,
   "files": [
     "sub.txt",
     "links.txt",
