@@ -1,40 +1,40 @@
 # 本轮订阅生成报告
 
-生成时间：2026-12-29 16:10:45（北京时间）
+生成时间：2026-12-30 01:08:35（北京时间）
 
 ## 漏斗
 
 | 阶段 | 数量 |
 |---|---|
-| 原始解析 | 6183 |
-| 合法 | 6183 |
-| 去重 | 4772 |
-| TCP 存活 | 3438 |
+| 原始解析 | 8725 |
+| 合法 | 8725 |
+| 去重 | 7060 |
+| TCP 存活 | 3894 |
 | 最终保留 | 500 |
 
 ## 源状态
 
 - anaer: 1568 条（ok）
-- mahdibland: 1648 条（ok）
-- Peasoft: 330 条（ok）
+- mahdibland: 4060 条（ok）
+- Peasoft: 392 条（ok）
 - Eternity: 200 条（ok）
-- Pawdroid: 16 条（ok）
+- Pawdroid: 9 条（ok）
 - roosterkid: 0 条（ok）
-- mheidari-ss: 2227 条（ok）
+- mheidari-ss: 2321 条（ok）
 - mfuu: 73 条（ok）
 - Barabama: 9 条（ok）
 - DeltaKronecker: 0 条（失败 HTTPError）
 - Ruk1ng001: 33 条（ok）
-- awesome-vpn: 41 条（ok）
+- awesome-vpn: 22 条（ok）
 - seed: 38 条（ok）
 
 ## 地区分布
 
-??:158 US:110 GB:68 CA:29 IT:27 DE:23 FR:13 ES:11 NL:10 CH:9 BR:8 UA:8 SG:7 AU:5 SE:2 PL:2 TW:2 RU:1 CZ:1 AT:1 FI:1 HK:1 ZA:1 MY:1 VN:1
+??:171 US:97 GB:67 DE:32 CA:28 IT:23 FR:13 NL:11 ES:10 BR:9 CH:9 UA:6 AU:5 JP:5 PL:3 RU:2 SE:2 SG:2 TW:2 CZ:1 HK:1 AT:1
 
 ## 协议分布
 
-ss:326 vmess:136 hysteria2:18 vless:16 trojan:4
+ss:310 vmess:152 hysteria2:18 vless:16 trojan:4
 
 ## 说明
 
