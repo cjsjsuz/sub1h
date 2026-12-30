@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-30 22:05:30",
-  "generated_at_utc": "2026-12-30T14:05:30Z",
+  "generated_at": "2026-12-31 04:44:26",
+  "generated_at_utc": "2026-12-30T20:44:26Z",
   "sources": [
     {
       "name": "anaer",
-      "count": 1568,
+      "count": 1221,
       "status": "ok"
     },
     {
       "name": "mahdibland",
-      "count": 4057,
+      "count": 4162,
       "status": "ok"
     },
     {
       "name": "Peasoft",
-      "count": 366,
+      "count": 355,
       "status": "ok"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Pawdroid",
-      "count": 10,
+      "count": 6,
       "status": "ok"
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 2390,
+      "count": 2358,
       "status": "ok"
     },
     {
       "name": "mfuu",
-      "count": 70,
+      "count": 64,
       "status": "ok"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "awesome-vpn",
-      "count": 22,
+      "count": 11,
       "status": "ok"
     },
     {
@@ -68,48 +68,47 @@
       "status": "ok"
     }
   ],
-  "raw": 8768,
-  "valid": 8768,
-  "uniq": 7115,
+  "raw": 8462,
+  "valid": 8461,
+  "uniq": 7076,
   "screened": true,
-  "tcp_alive": 3890,
+  "tcp_alive": 3551,
   "kept": 500,
   "by_region": {
-    "IT": 33,
-    "??": 165,
-    "NL": 10,
-    "DE": 42,
+    "IT": 30,
+    "??": 213,
+    "NL": 11,
     "RU": 1,
-    "US": 93,
-    "AU": 6,
-    "GB": 65,
-    "CA": 26,
+    "DE": 41,
+    "AU": 3,
+    "CA": 25,
+    "US": 62,
+    "GB": 66,
     "ES": 9,
-    "FR": 14,
-    "CH": 2,
+    "FR": 15,
     "CZ": 1,
-    "SE": 1,
+    "CH": 1,
     "PL": 2,
-    "BR": 9,
-    "TW": 1,
+    "BR": 1,
+    "SE": 1,
     "UA": 8,
-    "HK": 1,
-    "AT": 1,
-    "SG": 6,
     "FI": 1,
+    "AT": 1,
+    "SG": 4,
     "MY": 1,
-    "VN": 1,
-    "ZA": 1
+    "HK": 1,
+    "ZA": 1,
+    "VN": 1
   },
   "by_proto": {
-    "ss": 304,
+    "ss": 310,
     "vless": 13,
-    "vmess": 160,
+    "vmess": 154,
     "hysteria2": 18,
     "trojan": 5
   },
-  "tcp_ms_median": 148,
-  "elapsed_s": 32.3,
+  "tcp_ms_median": 101,
+  "elapsed_s": 34.8,
   "files": [
     "sub.txt",
     "links.txt",
