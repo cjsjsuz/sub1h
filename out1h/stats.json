@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31 04:44:26",
-  "generated_at_utc": "2026-12-30T20:44:26Z",
+  "generated_at": "2026-12-31 09:39:38",
+  "generated_at_utc": "2026-12-31T01:39:38Z",
   "sources": [
     {
       "name": "anaer",
@@ -34,12 +34,12 @@
     },
     {
       "name": "mheidari-ss",
-      "count": 2358,
+      "count": 2359,
       "status": "ok"
     },
     {
       "name": "mfuu",
-      "count": 64,
+      "count": 63,
       "status": "ok"
     },
     {
@@ -70,45 +70,46 @@
   ],
   "raw": 8462,
   "valid": 8461,
-  "uniq": 7076,
+  "uniq": 7077,
   "screened": true,
-  "tcp_alive": 3551,
+  "tcp_alive": 3506,
   "kept": 500,
   "by_region": {
-    "IT": 30,
-    "??": 213,
-    "NL": 11,
+    "IT": 31,
+    "??": 229,
+    "NL": 10,
     "RU": 1,
     "DE": 41,
     "AU": 3,
+    "US": 45,
     "CA": 25,
-    "US": 62,
     "GB": 66,
-    "ES": 9,
     "FR": 15,
     "CZ": 1,
+    "ES": 9,
     "CH": 1,
+    "SE": 1,
     "PL": 2,
     "BR": 1,
-    "SE": 1,
     "UA": 8,
-    "FI": 1,
     "AT": 1,
+    "HK": 1,
+    "FI": 1,
     "SG": 4,
     "MY": 1,
-    "HK": 1,
+    "VN": 1,
     "ZA": 1,
-    "VN": 1
+    "TW": 1
   },
   "by_proto": {
-    "ss": 310,
+    "ss": 302,
     "vless": 13,
-    "vmess": 154,
+    "vmess": 161,
     "hysteria2": 18,
-    "trojan": 5
+    "trojan": 6
   },
-  "tcp_ms_median": 101,
-  "elapsed_s": 34.8,
+  "tcp_ms_median": 134,
+  "elapsed_s": 34.6,
   "files": [
     "sub.txt",
     "links.txt",
