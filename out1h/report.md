@@ -1,27 +1,27 @@
 # 本轮订阅生成报告
 
-生成时间：2027-01-01 14:36:47（北京时间）
+生成时间：2027-01-01 23:45:23（北京时间）
 
 ## 漏斗
 
 | 阶段 | 数量 |
 |---|---|
-| 原始解析 | 9050 |
-| 合法 | 9050 |
-| 去重 | 7228 |
-| TCP 存活 | 4035 |
+| 原始解析 | 9003 |
+| 合法 | 9003 |
+| 去重 | 7190 |
+| TCP 存活 | 4008 |
 | 最终保留 | 500 |
 
 ## 源状态
 
 - anaer: 1868 条（ok）
 - mahdibland: 4209 条（ok）
-- Peasoft: 356 条（ok）
+- Peasoft: 306 条（ok）
 - Eternity: 200 条（ok）
 - Pawdroid: 11 条（ok）
 - roosterkid: 0 条（ok）
 - mheidari-ss: 2270 条（ok）
-- mfuu: 63 条（ok）
+- mfuu: 66 条（ok）
 - Barabama: 9 条（ok）
 - DeltaKronecker: 0 条（失败 HTTPError）
 - Ruk1ng001: 4 条（ok）
@@ -30,11 +30,11 @@
 
 ## 地区分布
 
-??:164 US:116 GB:62 CA:29 IT:26 DE:26 FR:15 NL:11 ES:11 UA:8 SG:6 AU:4 JP:3 RU:2 HK:2 BR:2 PL:2 TW:2 NO:1 CH:1 CZ:1 SE:1 AT:1 MY:1 VN:1 ZA:1 TH:1
+??:162 US:116 GB:63 CA:29 DE:28 IT:26 FR:15 ES:11 NL:10 UA:8 SG:6 AU:4 JP:3 RU:2 HK:2 BR:2 PL:2 TW:2 NO:1 CH:1 CZ:1 SE:1 AT:1 ZA:1 MY:1 VN:1 TH:1
 
 ## 协议分布
 
-ss:304 vmess:158 hysteria2:16 vless:12 trojan:10
+ss:305 vmess:157 hysteria2:16 vless:13 trojan:9
 
 ## 说明
 
